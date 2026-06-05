@@ -29,6 +29,9 @@
     ],
     "extra": {
       "supportsRtl": true
+    },
+    "experiments": {
+      "baseUrl": "/jellybolt-word-sparks"
     }
   }
 }
